@@ -1,0 +1,152 @@
+:root {
+    --red: #d10000;
+    --dark-red: #8b0000;
+    --black: #0d0d0d;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0b0000, #1a0000);
+    color: var(--white);
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: radial-gradient(circle at top, var(--red), var(--black));
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(209, 0, 0, 0.6);
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #ff1a1a;
+}
+
+.hero h2 {
+    font-size: 1.4rem;
+    margin-top: 10px;
+    color: #ffdada;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 1rem;
+    color: #f5f5f5;
+}
+
+/* SECTIONS */
+.section {
+    margin-top: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    border-left: 6px solid var(--red);
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.section h3 {
+    color: #ff4d4d;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+/* GRID */
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.detail-box {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 15px 18px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 0, 0, 0.4);
+    transition: 0.3s ease;
+}
+
+.detail-box:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+}
+
+.detail-box span {
+    display: block;
+    font-weight: 600;
+    color: #ff4d4d;
+    margin-bottom: 5px;
+}
+
+/* HIGHLIGHT */
+.highlight {
+    background: linear-gradient(135deg, #ff0000, #7a0000);
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 40px;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.6);
+}
+
+/* REGISTER */
+.register {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.register a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 15px 35px;
+    background: linear-gradient(135deg, #ff0000, #b30000);
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 50px;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.7);
+    transition: 0.3s ease;
+}
+
+.register a:hover {
+    background: linear-gradient(135deg, #ff3333, #cc0000);
+    transform: scale(1.08);
+}
+
+.note {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #ffcccc;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 60px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #ffb3b3;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero h2 {
+        font-size: 1.1rem;
+    }
+}
